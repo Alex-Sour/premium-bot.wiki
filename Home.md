@@ -1,5 +1,7 @@
 Weclome premium-bot wiki!
 
+***
+
 goooddddd evening today i will teach you about how to use
 
 
